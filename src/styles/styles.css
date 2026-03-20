@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@tailwind utilities;
+
+:root {
+  --main-color-bg: #121517;
+  --main-color-text: #ffffff;
+  --main-color-accent: #237249;
+  --second-color-text: #9d9d9d;
+  --second-color-accent: #35c66b;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("/fonts/Montserrat/Montserrat-VariableFont_wght.ttf")
+    format("truetype") url("/fonts/Montserrat/static/Montserrat-ExtraBold.ttf")
+    format("truetype") url("/fonts/Montserrat/static/Montserrat-Regular.ttf")
+    format("truetype") url("/fonts/Montserrat/static/Montserrat-Black.ttf")
+    format("truetype") url("/fonts/Montserrat/static/Montserrat-Bold.ttf")
+    format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: var(--main-color-bg);
+  color: var(--main-color-text);
+}
+
+@layer components {
+  .main-container {
+    @apply container px-6;
+  }
+
+  .accent-text {
+    @apply bg-linear-to-r from-(--main-color-accent) to-(--second-color-accent) text-transparent bg-clip-text;
+  }
+
+  .accent-bg {
+    @apply bg-linear-to-r from-(--main-color-accent) to-(--second-color-accent);
+  }
+
+  .accent-text-rev {
+    @apply bg-linear-to-l from-(--main-color-accent) to-(--second-color-accent) text-transparent bg-clip-text;
+  }
+
+  .accent-bg-rev {
+    @apply bg-linear-to-l from-(--main-color-accent) to-(--second-color-accent);
+  }
+
+  .menu-slack {
+    @apply after:bg-linear-to-r after:from-(--main-color-accent) after:to-(--second-color-accent) before:bg-linear-to-r before:from-(--main-color-accent) before:to-(--second-color-accent);
+  }
+}

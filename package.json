@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.2.2",
+    "posthtml": "^0.16.7",
+    "tailwindcss": "^4.2.2"
+  },
+  "scripts": {
+    "dev": "parcel src/index.html"
+  },
+  "devDependencies": {
+    "@parcel/config-default": "^2.16.4",
+    "@parcel/transformer-posthtml": "^2.16.4",
+    "@parcel/transformer-typescript-tsc": "^2.16.4",
+    "parcel": "^2.16.4",
+    "postcss": "^8.5.8",
+    "posthtml-include": "^2.0.1"
+  }
+}
