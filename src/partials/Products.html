@@ -1,52 +1,127 @@
-<section id="products">
-  <div class="section-header reveal">
-    <div>
-      <h2>New Our<br /><span class="accent">Products</span></h2>
-    </div>
-    <p>
-      Have time to buy the most harmonious drinks in the new Starbucks coffee
-      and don't forget about the discount!
-    </p>
-  </div>
+<section class="pb-16" id="products">
+  <div class="max-w-370 mx-auto flex flex-col gap-11">
+    <div class="flex px-6.25 flex-col gap-9">
+      <h2 class="text-[54px] flex flex-col leading-[1.09] font-extrabold">
+        New Our<br /><span class="accent-text-rev">Products</span>
+      </h2>
 
-  <div class="products-grid reveal-stagger">
-    <div class="product-card">
-      <div class="product-img-wrap placeholder-img">☕</div>
-      <div class="product-name">Latte</div>
-      <div class="product-desc">Our cafe will serve you quickly</div>
-      <div class="product-footer">
-        <div>
-          <div class="product-price">7.45$</div>
-          <div class="product-ml">330 ml</div>
-        </div>
-        <button class="buy-btn">Buy Product</button>
-      </div>
+      <p class="max-w-65 text-sm leading-[1.63] text-(--second-color-text)">
+        Have time to buy the most harmonious drinks in the new Starbucks coffee
+        and don't forget about the discount!
+      </p>
     </div>
 
-    <div class="product-card">
-      <div class="product-img-wrap placeholder-img">🫖</div>
-      <div class="product-name">Americano</div>
-      <div class="product-desc">Our cafe will serve you quickly</div>
-      <div class="product-footer">
-        <div>
-          <div class="product-price">7.45$</div>
-          <div class="product-ml">330 ml</div>
-        </div>
-        <button class="buy-btn">Buy Product</button>
-      </div>
-    </div>
-
-    <div class="product-card">
-      <div class="product-img-wrap placeholder-img">🍵</div>
-      <div class="product-name">Cappuccino</div>
-      <div class="product-desc">Our cafe will serve you quickly</div>
-      <div class="product-footer">
-        <div>
-          <div class="product-price">7.45$</div>
-          <div class="product-ml">330 ml</div>
-        </div>
-        <button class="buy-btn">Buy Product</button>
-      </div>
-    </div>
+    <ul
+      class="flex items-center gap-9 px-32 transition-transform duration-500 ease-in snap-x snap-mandatory overflow-x-auto"
+    >
+      <li class="relative shrink-0 max-w-45 p-px group snap-center">
+        <span
+          class="absolute inset-0 rounded-3xl bg-linear-to-br from-(--main-color-accent) via-(--second-color-accent) to-transparent opacity-80 group-hover:opacity-100 transition-opacity"
+        ></span>
+        <article
+          class="leading-[1.63] p-5 flex flex-col items-center gap-1 rounded-3xl bg-(--main-color-bg) relative z-10"
+        >
+          <div
+            class="relative flex justify-center items-center after:absolute after:w-30 after:h-30 after:rounded-full after:bg-linear-to-l after:from-(--main-color-accent) after:to-(--second-color-accent) after:shadow-[0_3px_60px_#237249]"
+          >
+            <img
+              class="relative z-10"
+              width="120"
+              src="./assets/latte-cup.png"
+              alt="latte"
+            />
+          </div>
+          <div class="flex flex-col items-center">
+            <h3 class="text-[22px] font-medium">Latte</h3>
+            <p class="text-sm text-(--second-color-text) text-center">
+              Our cafe will serve you quickly
+            </p>
+          </div>
+          <div class="inline-full flex flex-col items-center gap-5">
+            <ul class="flex items-center justify-center gap-6">
+              <li class="text-[22px] font-medium">6.99$</li>
+              <li class="text-sm text-(--second-color-text)">330 ml</li>
+            </ul>
+            <button
+              class="font-semibold text-xs leading-[1.46] py-2.5 rounded-3xl accent-bg-rev inline-full"
+            >
+              Buy Product
+            </button>
+          </div>
+        </article>
+      </li>
+      <li class="relative shrink-0 max-w-45 p-px group snap-center">
+        <span
+          class="absolute inset-0 rounded-3xl bg-linear-to-br from-(--main-color-accent) via-(--second-color-accent) to-transparent opacity-80 group-hover:opacity-100 transition-opacity"
+        ></span>
+        <article
+          class="leading-[1.63] p-5 flex flex-col items-center gap-1 rounded-3xl bg-(--main-color-bg) relative z-10"
+        >
+          <div
+            class="relative flex justify-center items-center after:absolute after:w-30 after:h-30 after:rounded-full after:bg-linear-to-l after:from-(--main-color-accent) after:to-(--second-color-accent) after:shadow-[0_3px_60px_#237249]"
+          >
+            <img
+              class="relative z-10"
+              width="120"
+              src="./assets/yellow-cup.png"
+              alt="house blend"
+            />
+          </div>
+          <div class="flex flex-col items-center">
+            <h3 class="text-[22px] font-medium">House Blend</h3>
+            <p class="text-sm text-(--second-color-text) text-center">
+              Our cafe will serve you quickly
+            </p>
+          </div>
+          <div class="inline-full flex flex-col items-center gap-5">
+            <ul class="flex items-center justify-center gap-6">
+              <li class="text-[22px] font-medium">9.99$</li>
+              <li class="text-sm text-(--second-color-text)">330 ml</li>
+            </ul>
+            <button
+              class="font-semibold text-xs leading-[1.46] py-2.5 rounded-3xl accent-bg-rev inline-full"
+            >
+              Buy Product
+            </button>
+          </div>
+        </article>
+      </li>
+      <li class="relative shrink-0 max-w-45 p-px group snap-center">
+        <span
+          class="absolute inset-0 rounded-3xl bg-linear-to-br from-(--main-color-accent) via-(--second-color-accent) to-transparent opacity-80 group-hover:opacity-100 transition-opacity"
+        ></span>
+        <article
+          class="leading-[1.63] p-5 flex flex-col items-center gap-1 rounded-3xl bg-(--main-color-bg) relative z-10"
+        >
+          <div
+            class="relative flex justify-center items-center after:absolute after:w-30 after:h-30 after:rounded-full after:bg-linear-to-l after:from-(--main-color-accent) after:to-(--second-color-accent) after:shadow-[0_3px_60px_#237249]"
+          >
+            <img
+              class="relative z-10"
+              width="120"
+              src="./assets/cup.png"
+              alt="cappucino"
+            />
+          </div>
+          <div class="flex flex-col items-center">
+            <h3 class="text-[22px] font-medium">Capuccino</h3>
+            <p class="text-sm text-(--second-color-text) text-center">
+              Our cafe will serve you quickly
+            </p>
+          </div>
+          <div class="inline-full flex flex-col items-center gap-5">
+            <ul class="flex items-center justify-center gap-6">
+              <li class="text-[22px] font-medium">7.45$</li>
+              <li class="text-sm text-(--second-color-text)">330 ml</li>
+            </ul>
+            <button
+              class="font-semibold text-xs leading-[1.46] py-2.5 rounded-3xl accent-bg-rev inline-full"
+            >
+              Buy Product
+            </button>
+          </div>
+        </article>
+      </li>
+    </ul>
   </div>
 </section>
