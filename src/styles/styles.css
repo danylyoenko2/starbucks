@@ -6,8 +6,10 @@
   --main-color-bg: #121517;
   --main-color-text: #ffffff;
   --main-color-accent: #237249;
+  --second-color-bg: #0b0c0d;
   --second-color-text: #9d9d9d;
   --second-color-accent: #35c66b;
+  --muted-color-text: #bbb3b366;
 }
 
 @font-face {
@@ -31,19 +33,27 @@ body {
 
 @layer components {
   .main-container {
-    @apply container px-6;
+    @apply container px-6.25 mx-auto;
   }
 
   .accent-text {
-    @apply bg-linear-to-r from-(--main-color-accent) to-(--second-color-accent) text-transparent bg-clip-text;
+    @apply bg-linear-to-l from-(--main-color-accent) to-(--second-color-accent) text-transparent bg-clip-text;
+  }
+
+  .title-text {
+    @apply text-[54px] font-extrabold tracking-tight leading-[1.09];
+  }
+
+  .second-text {
+    @apply text-(--second-color-text) text-sm leading-[1.63];
+  }
+
+  .footer-nav {
+    @apply text-(--muted-color-text) text-sm;
   }
 
   .accent-bg {
     @apply bg-linear-to-r from-(--main-color-accent) to-(--second-color-accent);
-  }
-
-  .accent-text-rev {
-    @apply bg-linear-to-l from-(--main-color-accent) to-(--second-color-accent) text-transparent bg-clip-text;
   }
 
   .accent-bg-rev {
@@ -51,6 +61,10 @@ body {
   }
 
   .menu-slack {
-    @apply after:bg-linear-to-r after:from-(--main-color-accent) after:to-(--second-color-accent) before:bg-linear-to-r before:from-(--main-color-accent) before:to-(--second-color-accent);
+    @apply after:transition-[rotate] before:transition-[rotate] after:duration-200 before:duration-200 after:h-0.5 before:h-0.5 after:w-full before:w-full after:bg-linear-to-r after:from-(--main-color-accent) after:to-(--second-color-accent) before:bg-linear-to-r before:from-(--main-color-accent) before:to-(--second-color-accent);
+  }
+
+  .active {
+    @apply after:absolute before:absolute after:rotate-45 before:-rotate-45 after:w-4/5 before:w-4/5;
   }
 }

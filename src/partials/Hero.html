@@ -1,70 +1,83 @@
 <section class="pb-16 min-h-[90dvh]" id="hero">
-  <div
-    class="max-w-370 mx-auto px-6.25 flex flex-col items-center justify-center gap-9"
-  >
-    <div class="flex flex-col justify-center gap-6.25 relative">
-      <div class="flex justify-center items-center z-10 relative">
-        <img class="" src="./assets/cup.png" alt="Starbucks cup" />
-      </div>
+  <div class="main-container flex flex-col items-center gap-9">
+    <div
+      class="flex flex-col justify-center gap-6.25 relative md:flex-row-reverse md:justify-end md:inline-full"
+    >
+      <div class="md:inline-full flex justify-center items-center">
+        <div class="flex justify-center z-10 relative md:grow md:h-full">
+          <img
+            class="object-cover"
+            src="./assets/cup.png"
+            alt="Starbucks cup"
+          />
+        </div>
 
-      <div class="absolute bottom-[47%] -right-6.25">
-        <img src="./assets/hero-bg-line.png" alt="bg line" />
+        <div class="absolute bottom-[47%] -right-6.25 flex md:-bottom-1/5">
+          <img
+            class="md:hidden"
+            src="./assets/hero-bg-line.png"
+            alt="bg line"
+          />
+          <img src="./assets/hero-bg-desctop.png" alt="bg line" />
+        </div>
       </div>
-
-      <div class="hero-content">
-        <h1 class="text-5xl font-extrabold">
+      <div class="md:max-w-143.75 flex flex-col gap-9 md:gap-14">
+        <h1 class="text-5xl font-extrabold md:text-[80px]">
           New Cafe <br />
           by <span class="accent-text">StarBucks</span>
         </h1>
-      </div>
-      <p class="text-xs leading-[1.65] text-(--second-color-text)">
-        Have time to buy the most harmonious drinks in the new Starbucks coffee
-        and don't forget about the discount!
-      </p>
-      <div class="flex items-center gap-2.5">
-        <button
-          class="accent-bg grow py-3.5 font-semibold rounded-4xl max-w-55"
-        >
-          Select a coffee
-        </button>
-        <button
-          class="relative inline-flex p-px rounded-full group cursor-pointer"
-        >
-          <span
-            class="absolute inset-0 rounded-full bg-linear-to-br from-white/70 via-white/10 to-transparent opacity-80 group-hover:opacity-100 transition-opacity"
-          ></span>
-          <span
-            class="relative block px-10 py-3 bg-(--main-color-bg) text-(--second-color-text) text-lg rounded-full w-full h-full group-hover:bg-[#1a1a1a] transition-colors"
-            >More</span
+        <p class="second-text text-xs md:text-[20px]">
+          Have time to buy the most harmonious drinks in the new Starbucks
+          coffee and don't forget about the discount!
+        </p>
+
+        <div class="flex items-center gap-2.5 md:gap-4">
+          <button
+            class="accent-bg grow py-3.5 font-semibold rounded-4xl max-w-55 md:py-5 md:max-w-xs md:text-2xl"
           >
-        </button>
+            Select a coffee
+          </button>
+          <button
+            class="relative inline-flex p-px rounded-full group cursor-pointer"
+          >
+            <span
+              class="absolute inset-0 rounded-full bg-linear-to-br from-white/70 via-white/10 to-transparent opacity-80 group-hover:opacity-100 transition-opacity"
+            >
+            </span>
+            <span
+              class="relative block px-10 py-3 bg-(--main-color-bg) text-(--second-color-text) text-lg rounded-full w-full h-full group-hover:bg-[#1a1a1a] transition-colors md:py-5 md:px-13.5 md:text-2xl"
+            >
+              More
+            </span>
+          </button>
+        </div>
+        <ul class="flex items-center gap-7.5">
+          <li>
+            <div class="text-[42px] flex justify-center md:text-[62px]">
+              9k <span class="accent-text">+</span>
+            </div>
+            <div class="text-xs text-(--second-color-text) md:text-[20px]">
+              Premium<br />Users
+            </div>
+          </li>
+          <li>
+            <div class="text-[42px] flex justify-center md:text-[62px]">
+              2k <span class="accent-text">+</span>
+            </div>
+            <div class="text-xs text-(--second-color-text) md:text-[20px]">
+              Happy<br />Customer
+            </div>
+          </li>
+          <li>
+            <div class="text-[42px] flex justify-center md:text-[62px]">
+              28 <span class="accent-text">+</span>
+            </div>
+            <div class="text-xs text-(--second-color-text) md:text-[20px]">
+              Awards<br />Winning
+            </div>
+          </li>
+        </ul>
       </div>
-      <ul class="flex items-center gap-7.5">
-        <li>
-          <div class="text-[42px] flex justify-center">
-            9k <span class="accent-text">+</span>
-          </div>
-          <div class="text-xs text-(--second-color-text)">
-            Premium<br />Users
-          </div>
-        </li>
-        <li>
-          <div class="text-[42px] flex justify-center">
-            2k <span class="accent-text">+</span>
-          </div>
-          <div class="text-xs text-(--second-color-text)">
-            Happy<br />Customer
-          </div>
-        </li>
-        <li>
-          <div class="text-[42px] flex justify-center">
-            28 <span class="accent-text">+</span>
-          </div>
-          <div class="text-xs text-(--second-color-text)">
-            Awards<br />Winning
-          </div>
-        </li>
-      </ul>
     </div>
   </div>
 </section>

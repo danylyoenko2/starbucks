@@ -1,22 +1,44 @@
-<header class="pt-8.5 pb-4.5">
-  <div class="main-container relative flex justify-between items-center">
-    <h1 class="z-20">
-      <a class="text-[22px] font-extrabold accent-text" href="#"> StarBucks </a>
+<header class="pt-8.5 pb-4.5 md:pt-12 md:pb-20">
+  <div
+    class="main-container relative flex justify-between items-center md:justify-start md:gap-24"
+  >
+    <h1 class="text-[22px] font-extrabold accent-text z-20 md:text-4xl">
+      <a href="#"> StarBucks </a>
     </h1>
     <button
-      class="flex gap-2 relative z-20 w-11 justify-center items-center h-11"
+      class="flex flex-col gap-2 relative z-20 w-11 justify-center items-center h-11 menu-slack md:hidden"
       data-menu="btn"
     >
-      <span class="bg-accent h-0.5 inline-full grow"></span>
+      <span class="accent-bg max-h-0.5 inline-full grow"></span>
     </button>
     <nav
-      class="hidden inset-0 fixed pt-24 z-10 bg-(--main-color-bg) md:flex"
+      class="hidden inset-0 fixed pt-24 z-15 bg-(--main-color-bg) md:flex md:relative md:pt-0"
       data-menu="nav"
     >
-      <ul class="flex flex-col justify-center items-center gap-3 text-3xl">
-        <li class="accent-text"><a href="#">Home</a></li>
-        <li class="accent-text"><a href="#select">Select</a></li>
-        <li class="accent-text"><a href="#shop">Shop</a></li>
+      <ul
+        class="flex flex-col justify-center items-center gap-3 text-3xl md:text-[18px] md:flex-row md:gap-22"
+      >
+        <li>
+          <a
+            class="accent-text hover:accent-text transition-color duration-200 md:text-(--second-color-text)"
+            href="#"
+            >Home</a
+          >
+        </li>
+        <li>
+          <a
+            class="accent-text hover:accent-text transition-color duration-200 md:text-(--second-color-text)"
+            href="#delicious"
+            >Select</a
+          >
+        </li>
+        <li>
+          <a
+            class="accent-text hover:accent-text transition-color duration-200 md:text-(--second-color-text)"
+            href="#products"
+            >Shop</a
+          >
+        </li>
       </ul>
     </nav>
   </div>
