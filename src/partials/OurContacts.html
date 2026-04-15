@@ -8,14 +8,23 @@
           class="absolute max-w-60 max-h-60 w-60 -left-10 bottom-6 shadow-[0,0,5px,0px,black]"
         >
           <img
-            class="object-cover block"
+            class="object-cover"
             src="./assets/contacts-build.png"
             alt="contacts build"
           />
         </div>
       </div>
-      <div class="absolute -bottom-3/5 -left-6.25 -right-6.25">
-        <img src="./assets/contacts-bg-mobile.png" alt="bg" />
+      <div
+        class="absolute -bottom-3/5 -left-6.25 -right-6.25 md:left-1/2 md:top-0"
+      >
+        <img
+          srcset="
+            ./assets/contacts-bg-mobile.png   768w,
+            ./assets/contacts-bg-desctop.png 1440w
+          "
+          sizes="(max-width: 768px) 768px, 1440px"
+          alt="bg"
+        />
       </div>
     </div>
     <div class="flex flex-col gap-9">

@@ -31,6 +31,13 @@ body {
   color: var(--main-color-text);
 }
 
+img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
 @layer components {
   .main-container {
     @apply container px-6.25 mx-auto;
@@ -41,11 +48,11 @@ body {
   }
 
   .title-text {
-    @apply text-[54px] font-extrabold tracking-tight leading-[1.09];
+    @apply text-[54px] font-extrabold tracking-tight leading-[1.09] md:text-[80px];
   }
 
   .second-text {
-    @apply text-(--second-color-text) text-sm leading-[1.63];
+    @apply text-(--second-color-text) text-sm leading-[1.63] md:text-[20px];
   }
 
   .footer-nav {

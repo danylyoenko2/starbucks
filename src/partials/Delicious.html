@@ -1,39 +1,56 @@
-<section class="pb-16 pt-4" id="delicious">
-  <div class="main-container flex flex-col gap-12">
+<section class="pb-16 pt-4 md:pb-25" id="delicious">
+  <div
+    class="main-container flex flex-col gap-12 md:flex-row md:justify-between"
+  >
     <div class="relative">
-      <div class="absolute -bottom-[38%] -left-6.25 -right-6.25">
-        <img src="./assets/delicious-bg-mobile.png" alt="bg" />
+      <div class="absolute -bottom-[38%] -left-6.25 -right-6.25 md:right-0">
+        <img
+          srcset="
+            ./assets/delicious-bg-mobile.png   768w,
+            ./assets/delicious-bg-desctop.png 1440w
+          "
+          sizes="(max-width: 768px) 768px, 1440px"
+          alt="bg"
+        />
       </div>
       <div
-        class="bg-(--main-color-accent) h-60 max-w-40 rounded-tr-full relative z-10"
+        class="bg-(--main-color-accent) h-60 max-w-40 rounded-tr-full relative z-10 md:w-116.25 md:max-w-116.25 md:h-171"
       >
         <div
-          class="absolute max-w-60 max-h-60 w-60 bottom-6 -left-2 shadow-[0,0,5px,0px,black]"
+          class="absolute max-w-50 max-h-60 w-60 bottom-6 -left-2 shadow-[0,0,5px,0px,black] md:max-w-150 md:w-171 md:max-h-171 md:bottom-20 md:-left-12"
         >
           <img
-            class="object-cover block"
-            src="./assets/delicious-interier.png"
+            class="object-cover block w-full max-w-full h-auto"
+            srcset="
+              ./assets/delicious-interier.png          768w,
+              ./assets/delicious-interier-desctop.png 1440w
+            "
+            sizes="(max-width: 768px) 768px, 1440px"
             alt="delicious interier"
           />
         </div>
       </div>
     </div>
 
-    <div class="flex flex-col gap-9">
+    <div class="flex flex-col gap-9 md:max-w-115 md:16">
       <h2
-        class="text-[48px] font-extrabold flex flex-col leading-[1.09] tracking-tight"
+        class="text-[48px] font-extrabold flex flex-col leading-[1.09] tracking-tight md:text-[80px]"
       >
         We make<span class="accent-text">delicious</span>
       </h2>
-      <p class="text-sm text-(--second-color-text)">
+      <p class="text-sm text-(--second-color-text) md:text-[20px]">
         Only in 2021 we have made more than 100,000 orders for you, your loved
         ones, all of you, and in 2022 we are ready to destroy the market.
       </p>
       <div class="relative flex justify-between items-center">
-        <div class="relative">
-          <img src="./assets/delicious-video-prev.png" alt="preview video" />
+        <div class="relative grow">
+          <img
+            class="object-cover"
+            src="./assets/delicious-video-prev.png"
+            alt="preview video"
+          />
           <button
-            class="absolute flex items-center justify-center gap-0.5 leading-[1.46] px-6 py-3 rounded-3xl accent-bg-rev top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 inline-full max-w-50"
+            class="absolute flex items-center justify-center gap-0.5 leading-[1.46] px-6 py-3 rounded-3xl accent-bg-rev top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 inline-full max-w-50 md:text-2xl md:max-w-80 md:py-5 md:px-10 md:rounded-[80px] md:gap-3"
           >
             <svg width="18" height="18">
               <use href="./assets/icons/delicious-play.svg" />
